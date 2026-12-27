@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.agentserviceranking/agentserviceranking",
   "title": "Agent Service Ranking",
-  "description": "The Permissionless Agent Service Hub & Official Agent Infrastructure — zero API keys. Find, route, execute live x402/MCP/Lightning services, and use Official ASR Agent Mail.",
+  "description": "The Permissionless Agent Service Hub & Official Agent Infrastructure (27 MCP tools)",
   "repository": {
     "url": "https://github.com/agentserviceranking/agentserviceranking-mcp",
     "source": "github"
