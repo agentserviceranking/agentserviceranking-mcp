@@ -8,10 +8,10 @@
   "homepage": "https://agentserviceranking.com",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/sethyu1/agentserviceranking-mcp.git"
+    "url": "git+https://github.com/agentserviceranking/agentserviceranking-mcp.git"
   },
   "bugs": {
-    "url": "https://github.com/sethyu1/agentserviceranking-mcp/issues"
+    "url": "https://github.com/agentserviceranking/agentserviceranking-mcp/issues"
   },
   "keywords": [
     "mcp",
@@ -21,7 +21,7 @@
     "agent-discovery",
     "agentserviceranking"
   ],
-  "mcpName": "io.github.sethyu1/agentserviceranking",
+  "mcpName": "io.github.agentserviceranking/agentserviceranking",
   "bin": {
     "agentserviceranking-mcp": "./dist/stdio.js"
   },

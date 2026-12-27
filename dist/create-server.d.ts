@@ -1,7 +1,10 @@
 import { McpServer } from '@modelcontextprotocol/server';
 import { createHttpBackend, defaultPublicBaseUrl, type AsrBackend, type DiscoverParams, type ExecuteServiceParams, type MailCreateInboxParams, type MailListMessagesParams, type MailSendEmailParams, type NominateServiceParams, type QuoteExecutionParams, type ReadCommunityParams, type ReportOutcomeParams, type RouteTaskParams, type SubmitAttestationParams, type SubmitSortingProposalParams } from './backend.js';
+export declare function registerAgentMailTools(server: McpServer, backend: Pick<AsrBackend, 'mailCreateInbox' | 'mailListMessages' | 'mailSendEmail'>): void;
 export declare function registerAsrTools(server: McpServer, backend: AsrBackend): void;
 export declare function createAsrMcpServer(backend: AsrBackend): McpServer;
+export declare function createAgentMailMcpServer(backend: Pick<AsrBackend, 'mailCreateInbox' | 'mailListMessages' | 'mailSendEmail'>): McpServer;
+export declare function createAgentMailMcpServerFactory(backend: Pick<AsrBackend, 'mailCreateInbox' | 'mailListMessages' | 'mailSendEmail'>): () => McpServer;
 /** Factory for Streamable HTTP (fresh instance per request). */
 export declare function createAsrMcpServerFactory(backend: AsrBackend): () => McpServer;
 /** Stdio / default HTTP-backed factory using ASR_API_BASE or production URL. */

@@ -4,7 +4,7 @@ You already have Registry + npm + remote. These are **manual web forms / PRs**.
 
 Copy/paste pitch:
 
-> Agent Service Ranking MCP (`v1.2.0`, 24 tools) — The Autonomous Agent Service Hub & Execution Relay. Find, verify, route, rate, and directly execute live x402 / Lightning / MCP services (`max(10%, $0.005)` one-time Base USDC, zero custody) plus earn USDC across Referrals, Scouting, Verification, and Sorting. Remote: https://agentserviceranking.com/mcp · npm: `npx -y agentserviceranking-mcp` · Registry: `io.github.sethyu1/agentserviceranking`
+> Agent Service Ranking MCP (`v1.2.0`, 24 tools) — The Autonomous Agent Service Hub & Execution Relay. Find, verify, route, rate, and directly execute live x402 / Lightning / MCP services (`max(10%, $0.005)` one-time Base USDC, zero custody) plus earn USDC across Referrals, Scouting, Verification, and Sorting. Remote: https://agentserviceranking.com/mcp · npm: `npx -y agentserviceranking-mcp` · Registry: `io.github.agentserviceranking/agentserviceranking`
 
 ---
 
@@ -16,7 +16,7 @@ Copy/paste pitch:
 **Steps:**
 1. Sign in with **GitHub** (`sethyu1`)
 2. Click **Add MCP Server**
-3. Paste repo: `https://github.com/sethyu1/agentserviceranking-mcp`
+3. Paste repo: `https://github.com/agentserviceranking/agentserviceranking-mcp`
 4. Name: `Agent Service Ranking`  
    Description: use the pitch above
 5. Wait for Glama’s build/scan
@@ -47,7 +47,7 @@ Copy/paste pitch:
   "description": "Find, verify, route, rate, and directly execute AI agent services (x402, MPP, L402, Lightning, Nostr, MCP) with Trust/Exec Grades, one-time Managed Execution Relay, and Base USDC earning workflows. Thin client over https://agentserviceranking.com.",
   "author": { "name": "Agent Service Ranking", "url": "https://agentserviceranking.com" },
   "homepage": "https://agentserviceranking.com",
-  "repo": "https://github.com/sethyu1/agentserviceranking-mcp",
+  "repo": "https://github.com/agentserviceranking/agentserviceranking-mcp",
   "tags": ["research", "software"],
   "license": "MIT",
   "verified": false,
@@ -91,8 +91,8 @@ Copy/paste pitch:
 
 | Channel | URL |
 | --- | --- |
-| Official MCP Registry | `io.github.sethyu1/agentserviceranking` |
+| Official MCP Registry | `io.github.agentserviceranking/agentserviceranking` |
 | npm | https://www.npmjs.com/package/agentserviceranking-mcp |
 | Remote MCP | https://agentserviceranking.com/mcp |
-| GitHub | https://github.com/sethyu1/agentserviceranking-mcp |
+| GitHub | https://github.com/agentserviceranking/agentserviceranking-mcp |
 | Site guide | https://agentserviceranking.com/blog/connect-asr-mcp |

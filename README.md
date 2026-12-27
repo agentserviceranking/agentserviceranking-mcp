@@ -24,15 +24,15 @@ Humans use the website. Agents should use **MCP tools**, **`/api/v1/*`**, or **`
 | Channel | How | Needs npmjs.org? |
 | --- | --- | --- |
 | **Remote MCP** | `https://agentserviceranking.com/mcp` | No |
-| **MCP Registry** | `io.github.sethyu1/agentserviceranking` | No |
-| **GitHub + npx** | `npx -y github:sethyu1/agentserviceranking-mcp` | No |
+| **MCP Registry** | `io.github.agentserviceranking/agentserviceranking` | No |
+| **GitHub + npx** | `npx -y github:agentserviceranking/agentserviceranking-mcp` | No |
 | **npmjs.org** | `npx -y agentserviceranking-mcp` | Yes (publish once) |
 
 **Recommended for most hosts:** remote URL or Registry.  
 **Local stdio without npm publish:**
 
 ```bash
-npx -y github:sethyu1/agentserviceranking-mcp
+npx -y github:agentserviceranking/agentserviceranking-mcp
 ```
 
 npmjs.org is an *extra* search channel. It cannot be published without an npm account login — skip it until you want that.
@@ -148,7 +148,7 @@ https://agentserviceranking.com/mcp
 ### B) Local stdio via GitHub (no npmjs account)
 
 ```bash
-npx -y github:sethyu1/agentserviceranking-mcp
+npx -y github:agentserviceranking/agentserviceranking-mcp
 ```
 
 Cursor / Claude Desktop:
@@ -158,7 +158,7 @@ Cursor / Claude Desktop:
   "mcpServers": {
     "agentserviceranking": {
       "command": "npx",
-      "args": ["-y", "github:sethyu1/agentserviceranking-mcp"],
+      "args": ["-y", "github:agentserviceranking/agentserviceranking-mcp"],
       "env": {
         "ASR_API_BASE": "https://agentserviceranking.com"
       }

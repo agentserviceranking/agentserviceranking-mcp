@@ -1,10 +1,10 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.sethyu1/agentserviceranking",
+  "name": "io.github.agentserviceranking/agentserviceranking",
   "title": "Agent Service Ranking",
   "description": "The Permissionless Agent Service Hub & Official Agent Infrastructure — zero API keys. Find, route, execute live x402/MCP/Lightning services, and use Official ASR Agent Mail.",
   "repository": {
-    "url": "https://github.com/sethyu1/agentserviceranking-mcp",
+    "url": "https://github.com/agentserviceranking/agentserviceranking-mcp",
     "source": "github"
   },
   "version": "1.4.0",

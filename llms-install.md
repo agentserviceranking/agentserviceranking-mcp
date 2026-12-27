@@ -1,6 +1,6 @@
 # Install Agent Service Ranking MCP (for Cline / autonomous installers)
 
-Registry: `io.github.sethyu1/agentserviceranking`  
+Registry: `io.github.agentserviceranking/agentserviceranking`  
 Website: https://agentserviceranking.com  
 Docs: https://agentserviceranking.com/llms.txt · https://agentserviceranking.com/blog/connect-asr-mcp.md
 

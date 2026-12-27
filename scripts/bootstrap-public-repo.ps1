@@ -1,4 +1,4 @@
-﻿# Creates/pushes the public thin-client repo (source only — no ASR backend).
+# Creates/pushes the public thin-client repo (source only — no ASR backend).
 # Prerequisites: gh auth login  AND  git configured.
 $ErrorActionPreference = "Stop"
 $here = Split-Path -Parent $PSScriptRoot
@@ -26,14 +26,14 @@ git init -b main
 git add .
 git commit -m "Initial public MCP client for Agent Service Ranking."
 
-gh repo view sethyu1/agentserviceranking-mcp 2>$null
+gh repo view agentserviceranking/agentserviceranking-mcp 2>$null
 if ($LASTEXITCODE -ne 0) {
-  gh repo create sethyu1/agentserviceranking-mcp --public --source=. --remote=origin --push
+  gh repo create agentserviceranking/agentserviceranking-mcp --public --source=. --remote=origin --push
 } else {
-  git remote add origin https://github.com/sethyu1/agentserviceranking-mcp.git 2>$null
+  git remote add origin https://github.com/agentserviceranking/agentserviceranking-mcp.git 2>$null
   git push -u origin main
 }
 
-Write-Host "Repo: https://github.com/sethyu1/agentserviceranking-mcp"
+Write-Host "Repo: https://github.com/agentserviceranking/agentserviceranking-mcp"
 Write-Host "Next: npm publish --access public"
 Write-Host "Then: mcp-publisher login github && mcp-publisher publish"
