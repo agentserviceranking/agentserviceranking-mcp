@@ -1,0 +1,23 @@
+{
+  "name": "agentserviceranking",
+  "displayName": "Agent Service Ranking",
+  "version": "1.4.0",
+  "description": "The Permissionless Agent Service Hub & Official Agent Infrastructure (27 MCP tools)",
+  "author": {
+    "name": "Agent Service Ranking",
+    "url": "https://agentserviceranking.com"
+  },
+  "homepage": "https://agentserviceranking.com",
+  "repository": "https://github.com/agentserviceranking/agentserviceranking-mcp",
+  "license": "MIT",
+  "keywords": [
+    "research",
+    "developer-tools",
+    "x402",
+    "mcp",
+    "execution-relay",
+    "discovery"
+  ],
+  "mcpServers": "./.mcp.json",
+  "skills": "./skills/"
+}
