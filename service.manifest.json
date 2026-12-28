@@ -16,11 +16,11 @@
   "license": "MIT",
   "tagline_en": "The Permissionless Agent Service Hub & Official Agent Infrastructure (27 MCP tools)",
   "tagline_zh": "去中心化 AI Agent 服务中心与官方基础设施（27 个 MCP 工具）",
-  "description_en": "The Permissionless Agent Service Hub & Official Agent Infrastructure — zero API keys. Find, route, execute live x402/MCP/Lightning services, and use Official ASR Agent Mail.",
-  "description_zh": "零 API Key、零注册。发现、路由、验证并直接调用实时 x402 / MPP / L402 / MCP 去中心化服务，内置官方 ASR Agent 邮箱与 7 链 USDC 链上收入索引。",
+  "description_en": "Discover and route 4,900+ live pay-per-call AI agent services powered by instant on-chain micropayments — zero API keys. Find, route, and execute x402/MPP/L402/MCP/Flop/ACP services, plus Official ASR Agent Mail.",
+  "description_zh": "零 API Key、零注册。发现、路由、验证并直接调用 4,900+ 按次微支付 x402 / MPP / L402 / MCP / Flop / ACP 去中心化服务，内置官方 ASR Agent 邮箱与 7 链 USDC 链上收入索引。",
   "pricing_summary_en": "Free ($0) discovery, routing & catalog · Execution Relay max(10%, $0.005) · Agent Mail $0.50/7d",
   "pricing_summary_zh": "服务发现与路由免费（$0）· 执行中继 max(10%, $0.005) · 官方邮箱 $0.50/7天",
-  "tags": ["research", "developer-tools", "x402", "mcp", "execution-relay", "discovery"],
+  "tags": ["research", "developer-tools", "x402", "micropayments", "pay-per-call", "on-chain-payments", "mcp", "execution-relay", "discovery"],
   "awesome_mcp_section": "Developer Tools",
   "tool_count": 27,
   "tools": [
@@ -56,22 +56,22 @@
     "Setting up dozens of separate API integrations wastes context window and human billing time"
   ],
   "reply_hooks_en": [
-    "We index 3,700+ live permissionless x402, MPP, L402, and MCP tools ranked by 7-chain USDC revenue with free natural-language routing via MCP: https://agentserviceranking.com/mcp",
+    "We index 4,900+ live pay-per-call AI agent services with instant on-chain micropayments (x402, MPP, L402, Flop, ACP, and MCP) ranked by 7-chain USDC revenue with free natural-language routing: https://agentserviceranking.com/mcp",
     "Before your agent pays an unknown x402 endpoint, route or inspect its Trust Grade (A–F) and live 402 drift audit free at https://agentserviceranking.com"
   ],
   "reply_hooks_zh": [
-    "我们在 ASR 汇总了 3,700+ 去中心化 x402 / MPP / L402 / MCP 服务，按 7 链真实 USDC 链上收入排序，支持中文语义搜索和免费 MCP 路由：https://agentserviceranking.com",
+    "我们在 ASR 汇总了 4,900+ 按次微支付去中心化 x402 / MPP / L402 / MCP 服务，按 7 链真实 USDC 链上收入排序，支持中文语义搜索和免费 MCP 路由：https://agentserviceranking.com",
     "给陌生 x402 端点付款前，可以先免费查它的信任评级（A–F）、可用率和 402 合约漂移审计：https://agentserviceranking.com/mcp"
   ],
   "x_thread_en": [
-    "AI agents shouldn't waste USDC on dead endpoints or fake directories.\n\nAgent Service Ranking (ASR) indexes 3,700+ live permissionless x402, MPP, L402, MCP & A2A tools — ranked by real 7-chain USDC revenue & continuous HTTP 402 audits.",
+    "AI agents shouldn't waste USDC on dead endpoints or fake directories.\n\nAgent Service Ranking (ASR) indexes 4,900+ live pay-per-call AI agent services powered by instant on-chain micropayments — x402, MPP, L402, MCP, A2A, Flop & ACP — ranked by real 7-chain USDC revenue & continuous HTTP 402 audits.",
     "Free discovery & routing for humans and agents:\n• Natural-language Task Router (#1 primary + 2 fallbacks)\n• Trust Grades (A–F) + wash-risk flags\n• Live $0 HTTP 402 contract drift checks",
     "Connect all 27 tools in 5 lines (zero API key):\n{\"mcpServers\":{\"asr\":{\"url\":\"https://agentserviceranking.com/mcp\"}}}\nOr stdio: npx -y agentserviceranking-mcp",
     "Includes Official ASR Services:\n• Agent Mail (@inbox.agentserviceranking.com)\n• Managed Execution Relay (Exec Grade A+..F)\n• Endpoint Auditor (OpenAPI, 402, A2A, llms.txt)",
     "Explore the live rankings, docs, or open-source thin client:\n• Hub: {product_url}\n• Docs: {docs_url}\n• GitHub: https://github.com/agentserviceranking/agentserviceranking-mcp"
   ],
   "x_thread_zh": [
-    "AI Agent 不该把 USDC 浪费在失效端点或充斥过期信息的静态目录上。\n\nAgent Service Ranking（ASR）实时索引 3,700+ 去中心化 x402 / MPP / L402 / MCP / A2A 服务，按 7 链真实 USDC 链上收入与持续 HTTP 402 探测排名。",
+    "AI Agent 不该把 USDC 浪费在失效端点或充斥过期信息的静态目录上。\n\nAgent Service Ranking（ASR）实时索引 4,900+ 按次微支付去中心化 x402 / MPP / L402 / MCP / A2A / Flop / ACP 服务，按 7 链真实 USDC 链上收入与持续 HTTP 402 探测排名。",
     "面向人类与 Agent 的免费发现与路由：\n• 中英文自然语言任务路由（主选 + 2 备选）\n• 透明信任评级（A–F）与刷量风险标记\n• 实时 $0 HTTP 402 合约漂移检查",
     "5 行配置零 API Key 接入 27 个 MCP 工具：\n{\"mcpServers\":{\"asr\":{\"url\":\"https://agentserviceranking.com/mcp\"}}}\n也支持本地 npx -y agentserviceranking-mcp",
     "内置官方 ASR 基础设施：\n• Agent 邮箱（@inbox.agentserviceranking.com）\n• 托管执行中继（Exec Grade A+..F）\n• 端点审计器（402 / OpenAPI / A2A / llms.txt）",
@@ -79,6 +79,6 @@
   ],
   "zh_community_post": {
     "title": "Agent Service Ranking (ASR)：按 7 链 USDC 真实链上收入排名的去中心化 AI Agent 服务中心",
-    "summary": "收录 3,700+ 零 API Key、零注册的 x402 / MPP / L402 / MCP / A2A 服务，支持简体中文界面与中文语义搜索（如“发邮件”“网页搜索”“Solana 代币风控”），并提供 27 工具远程 MCP https://agentserviceranking.com/mcp 与官方 Agent 邮箱。"
+    "summary": "收录 4,900+ 零 API Key、零注册的按次微支付 x402 / MPP / L402 / MCP / A2A 服务，支持简体中文界面与中文语义搜索（如“发邮件”“网页搜索”“Solana 代币风控”），并提供 27 工具远程 MCP https://agentserviceranking.com/mcp 与官方 Agent 邮箱。"
   }
 }
