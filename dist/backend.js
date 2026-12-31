@@ -131,7 +131,11 @@ export function createHttpBackend(opts) {
             const res = await fetchFn(`${base}/api/v1/execute`, {
                 method: 'POST',
                 headers,
-                body: JSON.stringify({ quote_id: params.quote_id, input: params.input }),
+                body: JSON.stringify({
+                    quote_id: params.quote_id,
+                    input: params.input,
+                    ...(params.sanitize_mode ? { sanitize_mode: params.sanitize_mode } : {}),
+                }),
             });
             const text = await res.text();
             try {

@@ -93,10 +93,12 @@ export interface ExecuteServiceParams extends QuoteExecutionParams {
     quote_id?: string;
     payment_ref?: string;
     payment_signature?: string;
+    sanitize_mode?: 'flag' | 'redact' | 'block';
+    use_starter_trial?: boolean;
 }
 export interface MailCreateInboxParams {
     handle?: string;
-    tier?: '7d' | '30d';
+    tier?: 'trial_24h' | '7d' | '30d';
     webhook_url?: string;
     payment_ref?: string;
     payment_signature?: string;

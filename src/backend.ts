@@ -102,11 +102,13 @@ export interface ExecuteServiceParams extends QuoteExecutionParams {
   quote_id?: string;
   payment_ref?: string;
   payment_signature?: string;
+  sanitize_mode?: 'flag' | 'redact' | 'block';
+  use_starter_trial?: boolean;
 }
 
 export interface MailCreateInboxParams {
   handle?: string;
-  tier?: '7d' | '30d';
+  tier?: 'trial_24h' | '7d' | '30d';
   webhook_url?: string;
   payment_ref?: string;
   payment_signature?: string;
@@ -305,7 +307,11 @@ export function createHttpBackend(opts: HttpBackendOptions): AsrBackend {
       const res = await fetchFn(`${base}/api/v1/execute`, {
         method: 'POST',
         headers,
-        body: JSON.stringify({ quote_id: params.quote_id, input: params.input }),
+        body: JSON.stringify({
+          quote_id: params.quote_id,
+          input: params.input,
+          ...(params.sanitize_mode ? { sanitize_mode: params.sanitize_mode } : {}),
+        }),
       });
       const text = await res.text();
       try {

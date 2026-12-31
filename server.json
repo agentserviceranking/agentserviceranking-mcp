@@ -2,12 +2,12 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.agentserviceranking/agentserviceranking",
   "title": "Agent Service Ranking",
-  "description": "The Permissionless Agent Service Hub & Official Agent Infrastructure (27 MCP tools)",
+  "description": "Permissionless AI agent hub: 7,500+ APIs, 350+ crypto credits & 6 official tools (x402/MCP)",
   "repository": {
     "url": "https://github.com/agentserviceranking/agentserviceranking-mcp",
     "source": "github"
   },
-  "version": "1.4.0",
+  "version": "1.5.0",
   "remotes": [
     {
       "type": "streamable-http",
@@ -18,7 +18,7 @@
     {
       "registryType": "npm",
       "identifier": "agentserviceranking-mcp",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "transport": {
         "type": "stdio"
       },
@@ -31,7 +31,7 @@
         },
         {
           "name": "ASR_API_KEY",
-          "description": "Optional Bearer amc_* agent API key for metered quota",
+          "description": "Optional Bearer amc_* agent API key for metered quota and prepaid crypto credits",
           "isRequired": false,
           "format": "string",
           "isSecret": true

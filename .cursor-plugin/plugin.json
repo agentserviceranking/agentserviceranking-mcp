@@ -1,8 +1,8 @@
 {
   "name": "agentserviceranking",
   "displayName": "Agent Service Ranking",
-  "version": "1.4.0",
-  "description": "The Permissionless Agent Service Hub & Official Agent Infrastructure (27 MCP tools)",
+  "version": "1.5.0",
+  "description": "Permissionless AI agent hub: 7,500+ APIs, 350+ crypto credits & 6 official tools (x402/MCP)",
   "author": {
     "name": "Agent Service Ranking",
     "url": "https://agentserviceranking.com"
@@ -17,8 +17,15 @@
     "micropayments",
     "pay-per-call",
     "on-chain-payments",
+    "crypto-payments",
+    "prepaid-credits",
+    "monero",
+    "zcash",
     "mcp",
     "execution-relay",
+    "agent-storage",
+    "agent-webhooks",
+    "agent-kv",
     "discovery"
   ],
   "mcpServers": "./.mcp.json",

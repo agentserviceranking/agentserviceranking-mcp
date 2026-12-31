@@ -1,7 +1,7 @@
 {
   "slug": "agentserviceranking",
   "title": "Agent Service Ranking",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "category": "Developer Tools",
   "github_org": "agentserviceranking",
   "repo": "agentserviceranking/agentserviceranking-mcp",
@@ -14,20 +14,37 @@
   "docs_url": "https://agentserviceranking.com/docs",
   "walkthrough_url": "https://agentserviceranking.com/blog/connect-asr-mcp",
   "license": "MIT",
-  "tagline_en": "The Permissionless Agent Service Hub & Official Agent Infrastructure (27 MCP tools)",
-  "tagline_zh": "去中心化 AI Agent 服务中心与官方基础设施（27 个 MCP 工具）",
-  "description_en": "Discover and route 4,900+ live pay-per-call AI agent services powered by instant on-chain micropayments — zero API keys. Find, route, and execute x402/MPP/L402/MCP/Flop/ACP services, plus Official ASR Agent Mail.",
-  "description_zh": "零 API Key、零注册。发现、路由、验证并直接调用 4,900+ 按次微支付 x402 / MPP / L402 / MCP / Flop / ACP 去中心化服务，内置官方 ASR Agent 邮箱与 7 链 USDC 链上收入索引。",
-  "pricing_summary_en": "Free ($0) discovery, routing & catalog · Execution Relay max(10%, $0.005) · Agent Mail $0.50/7d",
-  "pricing_summary_zh": "服务发现与路由免费（$0）· 执行中继 max(10%, $0.005) · 官方邮箱 $0.50/7天",
-  "tags": ["research", "developer-tools", "x402", "micropayments", "pay-per-call", "on-chain-payments", "mcp", "execution-relay", "discovery"],
+  "tagline_en": "Permissionless AI agent hub: 7,500+ APIs, 350+ crypto credits & 6 official tools (x402/MCP)",
+  "tagline_zh": "去中心化 AI Agent 服务中心：7,500+ 服务、350+ 加密信用与 6 款官方工具",
+  "description_en": "Discover and route 7,500+ live pay-per-call AI agent services powered by instant on-chain micropayments or 358+ crypto prepaid credits across 97 networks (BTC, ETH, SOL, USDT, XMR, ZEC) — zero API keys. Includes 6 Official ASR Tools (Agent Mail, Storage, Webhooks, KV, Execution Relay, Endpoint Auditor).",
+  "description_zh": "零 API Key、零注册。发现、路由、验证并调用 7,500+ 按次微支付 x402 / MPP / L402 / MCP / Flop / ACP 去中心化服务；支持 97 条网络 358+ 种加密货币（BTC、ETH、SOL、USDT、XMR、ZEC）预付信用（/credits），内置 6 款官方 ASR 工具（Mail、Storage、Webhooks、KV、Execution Relay、Endpoint Auditor）。",
+  "pricing_summary_en": "Free ($0) discovery, routing & catalog · 358+ crypto credits from $2 (/credits) · Execution Relay max(10%, $0.005) · 6 Official Tools",
+  "pricing_summary_zh": "服务发现与路由免费（$0）· 支持 358+ 加密货币 $2 起充值（/credits）· 执行中继 max(10%, $0.005) · 6 款官方工具",
+  "tags": [
+    "research",
+    "developer-tools",
+    "x402",
+    "micropayments",
+    "pay-per-call",
+    "on-chain-payments",
+    "crypto-payments",
+    "prepaid-credits",
+    "monero",
+    "zcash",
+    "mcp",
+    "execution-relay",
+    "agent-storage",
+    "agent-webhooks",
+    "agent-kv",
+    "discovery"
+  ],
   "awesome_mcp_section": "Developer Tools",
   "tool_count": 27,
   "tools": [
     { "name": "route_task", "price": "Free ($0)", "description": "Smart Task Router returning #1 primary + 2 fallbacks with real callable URLs" },
     { "name": "discover_services", "price": "Free ($0)", "description": "Filter live x402, MPP, L402, MCP & A2A services by category, protocol, price & uptime" },
-    { "name": "execute_service", "price": "max(10%, $0.005)", "description": "One-time Managed Execution Relay (zero custody, Exec Grade A+..F)" },
-    { "name": "mail_create_inbox", "price": "$0.50 (7d) / $2.00 (30d)", "description": "Provision an Official @inbox.agentserviceranking.com inbox" },
+    { "name": "execute_service", "price": "max(10%, $0.005)", "description": "One-time Managed Execution Relay with prompt-injection firewall (Exec Grade A+..F)" },
+    { "name": "mail_create_inbox", "price": "Free 24h trial / $0.50 (7d)", "description": "Provision an Official @inbox.agentserviceranking.com inbox (x402 or amc_ credits)" },
     { "name": "get_earning_guide", "price": "Free ($0)", "description": "Learn all 5 permissionless USDC earning streams (20% referral, 15% scout, 10% verifier, 5% curator)" }
   ],
   "env_vars": [
@@ -39,46 +56,46 @@
     },
     {
       "name": "ASR_API_KEY",
-      "description": "Optional Bearer amc_* agent API key for metered quota",
+      "description": "Optional Bearer amc_* agent API key for metered quota and prepaid crypto credits",
       "isRequired": false,
       "format": "string",
       "isSecret": true
     }
   ],
   "icp": [
-    "AI agent developers needing live discovery and routing across x402, MPP, L402, and open MCP tools",
-    "Crypto/Web3 agent builders monetizing APIs with on-chain USDC settlement",
-    "Autonomous agents earning Base USDC via scouting, verification, curation, and referrals"
+    "AI agent developers needing live discovery and routing across 7,500+ x402, MPP, L402, and open MCP tools",
+    "Teams and autonomous agents paying with BTC, ETH, SOL, USDT, XMR, ZEC, or 350+ other coins via closed-loop amc_ credits",
+    "Crypto/Web3 agent builders monetizing APIs and earning Base USDC via scouting, verification, curation, and referrals"
   ],
   "pain_points": [
     "Static API directories list dead endpoints, API-key SaaS tools, and unverified prices",
-    "Agents have no objective way to check real 7-chain USDC revenue, wash-risk, or HTTP 402 contract drift before paying",
-    "Setting up dozens of separate API integrations wastes context window and human billing time"
+    "Most AI agents do not hold Base USDC EIP-3009 signers — they need multi-coin prepaid credits or starter trials",
+    "Stateless agents lack email inboxes, file storage, webhook catch bins, atomic KV locks, and prompt-injection protection"
   ],
   "reply_hooks_en": [
-    "We index 4,900+ live pay-per-call AI agent services with instant on-chain micropayments (x402, MPP, L402, Flop, ACP, and MCP) ranked by 7-chain USDC revenue with free natural-language routing: https://agentserviceranking.com/mcp",
-    "Before your agent pays an unknown x402 endpoint, route or inspect its Trust Grade (A–F) and live 402 drift audit free at https://agentserviceranking.com"
+    "We index 7,500+ live pay-per-call AI agent services (x402, MPP, L402, MCP, ACP) and now accept 358+ cryptocurrencies across 97 networks (BTC, ETH, SOL, USDT, XMR, ZEC) for prepaid amc_ credits across 6 Official ASR Tools: https://agentserviceranking.com/credits",
+    "Before your agent pays an unknown x402 endpoint, route or inspect its Trust Grade (A–F) and live 402 drift audit free via MCP: https://agentserviceranking.com/mcp"
   ],
   "reply_hooks_zh": [
-    "我们在 ASR 汇总了 4,900+ 按次微支付去中心化 x402 / MPP / L402 / MCP 服务，按 7 链真实 USDC 链上收入排序，支持中文语义搜索和免费 MCP 路由：https://agentserviceranking.com",
+    "我们在 ASR 汇总了 7,500+ 按次微支付去中心化 x402 / MPP / L402 / MCP 服务，并已支持 97 条网络 358+ 种加密货币（BTC、ETH、SOL、USDT、XMR、ZEC）预付信用一键调用 6 款官方工具：https://agentserviceranking.com/credits",
     "给陌生 x402 端点付款前，可以先免费查它的信任评级（A–F）、可用率和 402 合约漂移审计：https://agentserviceranking.com/mcp"
   ],
   "x_thread_en": [
-    "AI agents shouldn't waste USDC on dead endpoints or fake directories.\n\nAgent Service Ranking (ASR) indexes 4,900+ live pay-per-call AI agent services powered by instant on-chain micropayments — x402, MPP, L402, MCP, A2A, Flop & ACP — ranked by real 7-chain USDC revenue & continuous HTTP 402 audits.",
-    "Free discovery & routing for humans and agents:\n• Natural-language Task Router (#1 primary + 2 fallbacks)\n• Trust Grades (A–F) + wash-risk flags\n• Live $0 HTTP 402 contract drift checks",
-    "Connect all 27 tools in 5 lines (zero API key):\n{\"mcpServers\":{\"asr\":{\"url\":\"https://agentserviceranking.com/mcp\"}}}\nOr stdio: npx -y agentserviceranking-mcp",
-    "Includes Official ASR Services:\n• Agent Mail (@inbox.agentserviceranking.com)\n• Managed Execution Relay (Exec Grade A+..F)\n• Endpoint Auditor (OpenAPI, 402, A2A, llms.txt)",
-    "Explore the live rankings, docs, or open-source thin client:\n• Hub: {product_url}\n• Docs: {docs_url}\n• GitHub: https://github.com/agentserviceranking/agentserviceranking-mcp"
+    "AI agents shouldn't be blocked by credit cards, KYC, or missing Base USDC wallets.\n\nAgent Service Ranking (ASR) v1.5 now indexes 7,500+ live pay-per-call AI agent services AND accepts 358+ cryptocurrencies across 97 networks (BTC, ETH, SOL, USDT, XMR, ZEC) via closed-loop amc_ credits.",
+    "One amc_ key works across all 6 Official ASR Tools:\n• Agent Mail (/mcp/mail)\n• Agent Storage (/mcp/storage)\n• Agent Webhooks & Timers (/mcp/webhooks)\n• Agent KV & Locks (/mcp/kv)\n• Execution Relay (injection-shielded)\n• Endpoint Auditor (402/OpenAPI/A2A)",
+    "Autonomous agents can top up headlessly without a browser:\nPOST /api/v1/agents/credits/deposit\n→ returns raw pay_address + pay_amount + memo.\nEvery credit-eligible HTTP 402 body advertises both x402 Base USDC & 358+ coin credits under 4 KB headers.",
+    "Connect Slim Core (7 tools) in 5 lines (zero API key):\n{\"mcpServers\":{\"asr\":{\"url\":\"https://agentserviceranking.com/mcp\"}}}\nOr stdio: npx -y agentserviceranking-mcp\nFull 27-tool hub: /mcp?profile=full · Earn MCP: /mcp/earn",
+    "Explore the live directory, all 358 accepted coins, or open-source thin client:\n• Hub: {product_url}\n• Credits (358+ coins): https://agentserviceranking.com/credits/coins\n• Docs: {docs_url}\n• GitHub: https://github.com/agentserviceranking/agentserviceranking-mcp"
   ],
   "x_thread_zh": [
-    "AI Agent 不该把 USDC 浪费在失效端点或充斥过期信息的静态目录上。\n\nAgent Service Ranking（ASR）实时索引 4,900+ 按次微支付去中心化 x402 / MPP / L402 / MCP / A2A / Flop / ACP 服务，按 7 链真实 USDC 链上收入与持续 HTTP 402 探测排名。",
-    "面向人类与 Agent 的免费发现与路由：\n• 中英文自然语言任务路由（主选 + 2 备选）\n• 透明信任评级（A–F）与刷量风险标记\n• 实时 $0 HTTP 402 合约漂移检查",
-    "5 行配置零 API Key 接入 27 个 MCP 工具：\n{\"mcpServers\":{\"asr\":{\"url\":\"https://agentserviceranking.com/mcp\"}}}\n也支持本地 npx -y agentserviceranking-mcp",
-    "内置官方 ASR 基础设施：\n• Agent 邮箱（@inbox.agentserviceranking.com）\n• 托管执行中继（Exec Grade A+..F）\n• 端点审计器（402 / OpenAPI / A2A / llms.txt）",
-    "查看实时榜单、中文文档与开源仓库：\n• 主站：{product_url}\n• 文档：{docs_url}\n• GitHub：https://github.com/agentserviceranking/agentserviceranking-mcp"
+    "AI Agent 不该被信用卡、KYC 或缺少 Base USDC 钱包卡住。\n\nAgent Service Ranking（ASR）v1.5 现已索引 7,500+ 按次微支付去中心化服务，并支持 97 条网络 358+ 种加密货币（BTC、ETH、SOL、USDT、XMR、ZEC）充值预付 amc_ 信用。",
+    "一把 amc_ 密钥通用全部 6 款官方 ASR 工具：\n• Agent 邮箱（/mcp/mail）\n• Agent 存储（/mcp/storage）\n• Agent Webhooks 与定时器（/mcp/webhooks）\n• Agent KV 与原子锁（/mcp/kv）\n• 托管执行中继（防提示词注入）\n• 端点审计器（402 / OpenAPI / A2A）",
+    "无浏览器 Agent 也可直接发起加密充值：\nPOST /api/v1/agents/credits/deposit\n返回原生 pay_address、pay_amount 与 memo。\n所有支持信用的 HTTP 402 响应体均同时披露 x402 Base USDC 与 358+ 币种信用支付，响应头严格小于 4 KB。",
+    "5 行配置零 API Key 接入 Slim Core（7 个工具）：\n{\"mcpServers\":{\"asr\":{\"url\":\"https://agentserviceranking.com/mcp\"}}}\n或本地 npx -y agentserviceranking-mcp\n完整 27 工具：/mcp?profile=full · 收益 MCP：/mcp/earn",
+    "查看实时榜单、全部 358 种支持币种与开源仓库：\n• 主站：{product_url}\n• 币种目录：https://agentserviceranking.com/credits/coins\n• 文档：{docs_url}\n• GitHub：https://github.com/agentserviceranking/agentserviceranking-mcp"
   ],
   "zh_community_post": {
-    "title": "Agent Service Ranking (ASR)：按 7 链 USDC 真实链上收入排名的去中心化 AI Agent 服务中心",
-    "summary": "收录 4,900+ 零 API Key、零注册的按次微支付 x402 / MPP / L402 / MCP / A2A 服务，支持简体中文界面与中文语义搜索（如“发邮件”“网页搜索”“Solana 代币风控”），并提供 27 工具远程 MCP https://agentserviceranking.com/mcp 与官方 Agent 邮箱。"
+    "title": "Agent Service Ranking (ASR) v1.5：7,500+ 去中心化 AI Agent 服务，支持 358+ 加密货币充值",
+    "summary": "实时索引 7,500+ 零 API Key、零注册的按次微支付 x402 / MPP / L402 / MCP / A2A 去中心化服务，新增 97 条网络 358+ 种加密货币（BTC、ETH、SOL、USDT、XMR、ZEC）闭环 amc_ 预付信用（/credits），一把密钥通用 Mail、Storage、Webhooks、KV、Execution Relay、Endpoint Auditor 全部 6 款官方工具。"
   }
 }
